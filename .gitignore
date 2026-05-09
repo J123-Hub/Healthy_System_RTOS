@@ -1,0 +1,60 @@
+# Build output
+DebugConfig/
+Listings/
+Objects/
+Output/
+out/
+*.lst
+
+# Keil/ARM toolchain
+*.axf
+*.d
+*.crf
+*.o
+*.mod
+*.s
+*.lst
+*.lnp
+*.htm
+*.hex
+*.bin
+*.map
+*.cod
+*.reg
+*.pdsc
+*.pack
+
+# Renesas FSP/RASC generated
+ra_gen/
+ra_cfg/
+ra/
+RTE/
+*.gpdsc
+*.scat
+
+# IDE
+.vscode/
+.settings/
+*.uvguix.*
+*.uvoptx
+*.uvprojx
+*.launch
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Large binaries
+*.pdf
+*.zip
+*.tar.gz
+*.mp3
+*.docx
+*.png
+
+# Temporary files
+*.tmp
+temp_docx.zip
